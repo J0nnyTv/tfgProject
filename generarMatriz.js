@@ -209,7 +209,7 @@ class Prado {
     this.desc = ["Te ubicas en un prado apacible y lleno de vida","Tras adentrarte en los prados consigues vislumbrar una antigua formación, así es, es el portal perdido de Artrashfal, por fin podrás volver a casa"];
     this.lexica = [lexica_prado,false];
     this.border = "Parece que no hay nada mas de interés más allá de estas colinas";
-    this.img = ["https://www.wallpaperup.com/uploads/wallpapers/2018/10/08/1296119/722da5c4b76d51e8f4fcc3fc5e6c0567.jpg","https://i.pinimg.com/originals/4f/6f/60/4f6f60bfb0668c303a6dfb5302cffb91.jpg"];
+    this.img = ["https://image.lexica.art/full_webp/15993264-c967-4564-9f7b-faba0bf9d639","https://i.pinimg.com/originals/4f/6f/60/4f6f60bfb0668c303a6dfb5302cffb91.jpg"];
     this.rand = 30
     this.color = '#28ce16';
     this.eventos_desc = eventosPrado;
