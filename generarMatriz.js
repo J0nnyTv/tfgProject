@@ -160,7 +160,7 @@ class Montaña {
     this.desc = ["Estas en las cumbres de unas imponentes montañas","Tras un largo viaje por los montes consigues alcanzar la montaña magna, según se cuenta en su interior se haya el mayor de los tesoros jamás vistos, tras una larga aventura sabes que has logrado alcanzar tu objetivo"];
     this.lexica = [lexica_montana,false];
     this.border = "En esa zona hay una cordillera muy extrema";
-    this.img = ["https://www.xtrafondos.com/wallpapers/montanas-con-nieve-en-el-bosque-3934.jpg","https://images5.alphacoders.com/333/333032.jpg"];
+    this.img = ["https://cdn.prompthero.com/cw1b3ibabyyjpx9y9dt9nv1y1q-nano-banana-2-mountainss.png","https://images5.alphacoders.com/333/333032.jpg"];
     this.rand = 10;
     this.color = '#ce4a16';
     this.eventos_desc = eventosMontaña;

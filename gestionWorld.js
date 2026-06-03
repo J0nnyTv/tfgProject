@@ -485,6 +485,7 @@ function noShow(){
   map.style.display = "none";
   player.style.display = "none";
   inicio.style.display = "block";
+  document.querySelector("footer").style.display = "none";
 }
 
 function Show(){
@@ -496,6 +497,7 @@ function Show(){
   bag.style.display = "block";
   map.style.display = "block";
   player.style.display = "block";
+  document.querySelector("footer").style.display = "none";
 }
 
 // Comienzo de juego
