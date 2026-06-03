@@ -39,9 +39,9 @@ Quería que el juego fuera accesible para todos, así que está desarrollado con
 
 ¡La mejor parte de un juego es jugarlo! Puedes probar la demo directamente desde tu navegador:
 
-🔗 **[Jugar a Adventure Game A.I.](http://wowadventure.mygamesonline.org/)**
+🔗 **[Jugar a Adventure Game A.I.](https://tfg.projectstv.com/)**
 
-*(Nota: Si en algún momento el enlace gratuito se cae, ¡que no cunda el pánico!)* **Para ejecutarlo en tu propio ordenador (Modo Local):**
+**Para ejecutarlo en tu propio ordenador (Modo Local):**
 1. Clona el repositorio o descárgalo en un `.zip`.
 2. Abre la carpeta y haz doble clic en el archivo `index.html`.
 3. ¡Pon tu nombre de aventurero, elige el tamaño del mapa y a explorar! 🧭
