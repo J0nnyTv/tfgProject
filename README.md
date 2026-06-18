@@ -15,7 +15,7 @@ Tu objetivo será explorar un mundo medieval fantástico que **se genera de form
 
 ---
 
-## ✨ Características principales (¡Lo chulo del juego!)
+## ✨ Características principales
 
 * 🗺️ **Mundo Procedural:** Cada partida es distinta. Un algoritmo se encarga de crear el entorno teniendo en cuenta las casillas de tu alrededor para que la exploración tenga todo el sentido del mundo.
 * 🎨 **Imágenes por IA (Lexica):** Cada escenario que ves es extraído mediante la API de [Lexica](https://lexica.art/), basándose en *prompts* específicos para ilustrar lo que está pasando sin freír la tarjeta gráfica de tu dispositivo.
